@@ -1,0 +1,16 @@
+[
+  verbose: false,
+  private: false,
+  skip: false,
+  router: "lib/shut_up_web/router.ex",
+  # Fail the build on any finding, whatever its confidence.
+  exit: "low",
+  format: "txt",
+  out: "",
+  threshold: "low",
+  ignore: [],
+  # Reviewed false positives for the traversal check. Both modules only touch
+  # server-generated names or temporary upload files, and the storage adapter
+  # validates every path with Path.safe_relative/1.
+  ignore_files: ["lib/shut_up/media.ex", "lib/shut_up/media/storage/local.ex"]
+]

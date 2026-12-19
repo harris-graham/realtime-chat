@@ -1,0 +1,332 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n>1);\n"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} day ago"
+msgid_plural "%{count} days ago"
+msgstr[0] "il y a %{count} jour"
+msgstr[1] "il y a %{count} jours"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} hour ago"
+msgid_plural "%{count} hours ago"
+msgstr[0] "il y a %{count} heure"
+msgstr[1] "il y a %{count} heures"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} invitation"
+msgid_plural "%{count} invitations"
+msgstr[0] "%{count} invitation"
+msgstr[1] "%{count} invitations"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} minute ago"
+msgid_plural "%{count} minutes ago"
+msgstr[0] "il y a %{count} minute"
+msgstr[1] "il y a %{count} minutes"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} month ago"
+msgid_plural "%{count} months ago"
+msgstr[0] "il y a %{count} mois"
+msgstr[1] "il y a %{count} mois"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} mutual friend"
+msgid_plural "%{count} mutual friends"
+msgstr[0] "%{count} ami en commun"
+msgstr[1] "%{count} amis en commun"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} request"
+msgid_plural "%{count} requests"
+msgstr[0] "%{count} demande"
+msgstr[1] "%{count} demandes"
+
+#, elixir-autogen, elixir-format
+msgid "%{count} year ago"
+msgid_plural "%{count} years ago"
+msgstr[0] "il y a %{count} an"
+msgstr[1] "il y a %{count} ans"
+
+#, elixir-autogen, elixir-format
+msgid "Accept"
+msgstr "Accepter"
+
+#, elixir-autogen, elixir-format
+msgid "Account"
+msgstr "Compte"
+
+#, elixir-autogen, elixir-format
+msgid "Actions"
+msgstr "Actions"
+
+#, elixir-autogen, elixir-format
+msgid "Add"
+msgstr "Ajouter"
+
+#, elixir-autogen, elixir-format
+msgid "Already have an account?"
+msgstr "Vous avez déjà un compte ?"
+
+#, elixir-autogen, elixir-format
+msgid "An invitation already exists between you."
+msgstr "Une invitation existe déjà entre vous."
+
+#, elixir-autogen, elixir-format
+msgid "Attempting to reconnect"
+msgstr "Tentative de reconnexion"
+
+#, elixir-autogen, elixir-format
+msgid "Back"
+msgstr "Retour"
+
+#, elixir-autogen, elixir-format
+msgid "Cancel the request"
+msgstr "Annuler la demande"
+
+#, elixir-autogen, elixir-format
+msgid "Change password"
+msgstr "Modifier le mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "Chat"
+msgstr "Discussion"
+
+#, elixir-autogen, elixir-format
+msgid "Close"
+msgstr "Fermer"
+
+#, elixir-autogen, elixir-format
+msgid "Confirm new password"
+msgstr "Confirmer le nouveau mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "Confirm password"
+msgstr "Confirmation du mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "Conversation not found."
+msgstr "Conversation introuvable."
+
+#, elixir-autogen, elixir-format
+msgid "Conversations"
+msgstr "Conversations"
+
+#, elixir-autogen, elixir-format
+msgid "Create an account"
+msgstr "Créer un compte"
+
+#, elixir-autogen, elixir-format
+msgid "Creating account..."
+msgstr "Création du compte..."
+
+#, elixir-autogen, elixir-format
+msgid "Current password"
+msgstr "Mot de passe actuel"
+
+#, elixir-autogen, elixir-format
+msgid "Decline"
+msgstr "Refuser"
+
+#, elixir-autogen, elixir-format
+msgid "Don't have an account?"
+msgstr "Vous n'êtes pas inscrit ?"
+
+#, elixir-autogen, elixir-format
+msgid "First name"
+msgstr "Prénom"
+
+#, elixir-autogen, elixir-format
+msgid "Invalid username or password"
+msgstr "Nom d'utilisateur ou mot de passe incorrect"
+
+#, elixir-autogen, elixir-format
+msgid "Invitations"
+msgstr "Invitations"
+
+#, elixir-autogen, elixir-format
+msgid "Keep me logged in"
+msgstr "Rester connecté"
+
+#, elixir-autogen, elixir-format
+msgid "Last name"
+msgstr "Nom"
+
+#, elixir-autogen, elixir-format
+msgid "Log in"
+msgstr "Se connecter"
+
+#, elixir-autogen, elixir-format
+msgid "Log out"
+msgstr "Se déconnecter"
+
+#, elixir-autogen, elixir-format
+msgid "Logged out successfully."
+msgstr "Vous êtes déconnecté."
+
+#, elixir-autogen, elixir-format
+msgid "Manage your profile and your password"
+msgstr "Gérez votre profil et votre mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "New password"
+msgstr "Nouveau mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "No invitation for now..."
+msgstr "Aucune invitation pour le moment..."
+
+#, elixir-autogen, elixir-format
+msgid "No request for now..."
+msgstr "Aucune demande pour le moment..."
+
+#, elixir-autogen, elixir-format
+msgid "Nobody to suggest for now..."
+msgstr "Aucune suggestion pour le moment..."
+
+#, elixir-autogen, elixir-format
+msgid "Offline"
+msgstr "Hors ligne"
+
+#, elixir-autogen, elixir-format
+msgid "Online"
+msgstr "En ligne"
+
+#, elixir-autogen, elixir-format
+msgid "Only JPEG and PNG pictures are accepted"
+msgstr "Seules les images JPEG et PNG sont acceptées"
+
+#, elixir-autogen, elixir-format
+msgid "Only one picture can be sent at a time"
+msgstr "Une seule image peut être envoyée à la fois"
+
+#, elixir-autogen, elixir-format
+msgid "Other users"
+msgstr "Autres utilisateurs"
+
+#, elixir-autogen, elixir-format
+msgid "Password"
+msgstr "Mot de passe"
+
+#, elixir-autogen, elixir-format
+msgid "Password updated. Please log in again."
+msgstr "Mot de passe modifié. Veuillez vous reconnecter."
+
+#, elixir-autogen, elixir-format
+msgid "Picture"
+msgstr "Image"
+
+#, elixir-autogen, elixir-format
+msgid "Profile updated."
+msgstr "Profil mis à jour."
+
+#, elixir-autogen, elixir-format
+msgid "Remove picture"
+msgstr "Retirer l'image"
+
+#, elixir-autogen, elixir-format
+msgid "Requests"
+msgstr "Demandes"
+
+#, elixir-autogen, elixir-format
+msgid "SHUT UP"
+msgstr "SHUT UP"
+
+#, elixir-autogen, elixir-format
+msgid "Save profile"
+msgstr "Enregistrer le profil"
+
+#, elixir-autogen, elixir-format
+msgid "Saving..."
+msgstr "Enregistrement..."
+
+#, elixir-autogen, elixir-format
+msgid "Select a conversation to start..."
+msgstr "Sélectionnez une conversation pour commencer..."
+
+#, elixir-autogen, elixir-format
+msgid "Send"
+msgstr "Envoyer"
+
+#, elixir-autogen, elixir-format
+msgid "Send a picture"
+msgstr "Envoyer une image"
+
+#, elixir-autogen, elixir-format
+msgid "Send requests to start a conversation..."
+msgstr "Envoyez des demandes pour commencer une conversation..."
+
+#, elixir-autogen, elixir-format
+msgid "Sign up"
+msgstr "S'inscrire"
+
+#, elixir-autogen, elixir-format
+msgid "Something went wrong!"
+msgstr "Une erreur est survenue !"
+
+#, elixir-autogen, elixir-format
+msgid "Start a conversation with %{name}"
+msgstr "Commencez une conversation avec %{name}"
+
+#, elixir-autogen, elixir-format
+msgid "This item no longer exists."
+msgstr "Cet élément n'existe plus."
+
+#, elixir-autogen, elixir-format
+msgid "This picture could not be uploaded"
+msgstr "Cette image n'a pas pu être envoyée"
+
+#, elixir-autogen, elixir-format
+msgid "This picture is too large (5 MB maximum)"
+msgstr "Cette image est trop volumineuse (5 Mo maximum)"
+
+#, elixir-autogen, elixir-format
+msgid "Unread messages"
+msgstr "Messages non lus"
+
+#, elixir-autogen, elixir-format
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+#, elixir-autogen, elixir-format
+msgid "We can't find the internet"
+msgstr "Impossible de joindre Internet"
+
+#, elixir-autogen, elixir-format
+msgid "Welcome back!"
+msgstr "Bon retour !"
+
+#, elixir-autogen, elixir-format
+msgid "Write a message"
+msgstr "Écrire un message"
+
+#, elixir-autogen, elixir-format
+msgid "You are already friends."
+msgstr "Vous êtes déjà amis."
+
+#, elixir-autogen, elixir-format
+msgid "You cannot add yourself."
+msgstr "Vous ne pouvez pas vous ajouter vous-même."
+
+#, elixir-autogen, elixir-format
+msgid "You must log in to access this page."
+msgstr "Vous devez vous connecter pour accéder à cette page."
+
+#, elixir-autogen, elixir-format
+msgid "close"
+msgstr "fermer"
+
+#, elixir-autogen, elixir-format
+msgid "just now"
+msgstr "à l'instant"

@@ -1,0 +1,39 @@
+services:
+  # PostgreSQL. Start it alone with `docker compose up -d db` when Elixir is
+  # installed on the host.
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: shut_up_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # The application itself, for people who only have Docker:
+  #   docker compose --profile app up
+  web:
+    profiles: ["app"]
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    command: sh -c "mix deps.get && mix setup && mix phx.server"
+    environment:
+      DB_HOST: db
+    ports:
+      - "4000:4000"
+    volumes:
+      - .:/app
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

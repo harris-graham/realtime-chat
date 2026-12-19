@@ -1,0 +1,12 @@
+# Development image: Elixir + Erlang, Hex/Rebar and inotify (for code reloading).
+# Used by `docker compose --profile app up` so nothing has to be installed on
+# the host machine except Docker.
+FROM elixir:1.20
+
+RUN mix local.hex --force \
+ && mix local.rebar --force \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends inotify-tools \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app

@@ -1,0 +1,12 @@
+{
+  "coverage_options": {
+    "minimum_coverage": 90,
+    "treat_no_relevant_lines_as_covered": true
+  },
+  "skip_files": [
+    "test/",
+    "lib/shut_up/application.ex",
+    "lib/shut_up_web/components/core_components.ex",
+    "lib/shut_up_web/telemetry.ex"
+  ]
+}
